@@ -37,8 +37,3 @@ AI-Code-Buddy/
     ├── workflow.png
     └── output.png
 ```
-
-## 📌 Note
-
-This workflow is built for learning and experimentation with AI agents and workflow automation. Credentials are not included in this repository and must be configured separately.
-
