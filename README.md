@@ -30,7 +30,7 @@ AI Code Buddy is a multi-agent AI coding assistant built using n8n. It helps use
 ## 📂 Project Structure
 
 ```text
-AI-Code-Buddy/
+cod-bud/
 ├── Code-Bud.json
 ├── README.md
 └── screenshots/
